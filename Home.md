@@ -1,1 +1,1 @@
-Welcome to the MyHomebrewLauncher3DS wiki!
+Welcome to the My Homebrew Packs wiki!
